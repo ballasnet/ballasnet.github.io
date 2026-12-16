@@ -1463,7 +1463,7 @@ const allGames = [
   { title: "Left 4 Dead 2", slug: "left-4-dead-2", image: "/oyunindir/left-4-dead-2/left-4-dead-2.webp", tags: ["Popüler", "Düşük Sistem"] }
 ];
 
-// vitrine yeni düştü kartı: listenin en sonundaki oyunu gösterir
+// vitrine yeni düştü 
 const yeniKart = document.getElementById("yeni-gelen");
 const sonOyun = allGames[allGames.length - 1];
 yeniKart.href = "/oyunindir/" + sonOyun.slug + "/";
@@ -1869,7 +1869,7 @@ document.addEventListener("DOMContentLoaded", () => {
   checkSnowVisibility();
 });
 
-// rastgele çark (2 sn bekleme, yeni sekme)
+// çark
 (() => {
   const wheel = document.querySelector('.wheel.random-link');
   if (!wheel) return;
